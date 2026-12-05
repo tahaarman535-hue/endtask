@@ -1,0 +1,401 @@
+
+/* General Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: #f3f6fc;
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+/* Navbar */
+
+.navbar {
+    background: linear-gradient(120deg, #101c3d, #243b70);
+    padding: 18px 0;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.12);
+}
+
+.navbar-brand {
+    font-size: 19px;
+}
+
+.brand-icon {
+    margin-left: 8px;
+}
+
+.navbar-text {
+    color: #cbd5e1 !important;
+    font-size: 13px;
+}
+
+/* Hero Section */
+
+.hero-section {
+    padding: 20px 0;
+}
+
+.hero-label,
+.small-label {
+    color: #5276db;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.hero-section h1 {
+    font-size: 38px;
+    font-weight: 800;
+    color: #172554;
+}
+
+.hero-section h1 span {
+    color: #5276db;
+}
+
+.hero-section p {
+    color: #718096;
+    margin-top: 12px;
+}
+
+/* Statistics */
+
+.stat-card {
+    background: white;
+    padding: 22px;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(30, 41, 59, 0.04);
+    transition: 0.3s;
+    border: 1px solid #edf0f7;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-card p {
+    color: #8490a5;
+    font-size: 14px;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+.stat-card h3 {
+    font-size: 30px;
+    font-weight: 800;
+    color: #172554;
+}
+
+.stat-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    font-size: 22px;
+}
+
+.blue {
+    background: #e7efff;
+}
+
+.green {
+    background: #dcfce7;
+}
+
+.red {
+    background: #fee2e2;
+}
+
+/* Main Cards */
+
+.main-card {
+    background: white;
+    border-radius: 20px;
+    padding: 28px;
+    border: 1px solid #edf0f7;
+    box-shadow: 0 7px 30px rgba(30, 41, 59, 0.045);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section-heading h4 {
+    font-weight: 800;
+    color: #172554;
+    margin-top: 7px;
+}
+
+.section-heading p {
+    font-size: 13px;
+    color: #8993a6;
+    margin-bottom: 0;
+}
+
+.heading-icon {
+    width: 50px;
+    height: 50px;
+    background: #eef2ff;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.divider {
+    height: 1px;
+    background: #edf0f5;
+    margin: 23px 0;
+}
+
+/* Inputs */
+
+.form-label {
+    font-weight: 700;
+    color: #334155;
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.form-control {
+    padding: 13px 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 11px;
+    background: #f8fafc;
+    font-family: 'Cairo', sans-serif;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.form-control:focus {
+    background: white;
+    border-color: #5276db;
+    box-shadow: 0 0 0 4px rgba(82, 118, 219, 0.12);
+}
+
+/* Buttons */
+
+.btn {
+    border-radius: 11px;
+    padding: 12px 24px;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-primary-custom {
+    background: linear-gradient(120deg, #4169d8, #3154b7);
+    color: white;
+    border: none;
+}
+
+.btn-primary-custom:hover {
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(65, 105, 216, 0.25);
+}
+
+.btn-light-custom {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+}
+
+.btn-light-custom:hover {
+    background: #e2e8f0;
+}
+
+/* Students Table */
+
+.table {
+    min-width: 750px;
+}
+
+.table thead th {
+    background: #f4f6fb;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 16px 10px;
+    border: none;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 16px 10px;
+    font-size: 13px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #475569;
+}
+
+.student-name {
+    font-weight: 800;
+    color: #172554 !important;
+}
+
+.status-pass {
+    background: #dcfce7;
+    color: #15803d;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+.status-fail {
+    background: #fee2e2;
+    color: #dc2626;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+.empty-message {
+    color: #94a3b8 !important;
+    padding: 30px !important;
+}
+
+/* Mercy Committee */
+
+.mercy-card {
+    background: linear-gradient(135deg, #ffffff, #f7f8ff);
+}
+
+.mercy-button {
+    background: linear-gradient(120deg, #f5a623, #e58a17);
+    color: white;
+    border: none;
+    box-shadow: 0 5px 15px rgba(229, 138, 23, 0.15);
+}
+
+.mercy-button:hover {
+    background: #d97706;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.report-box {
+    background: #f8faff;
+    border: 1px dashed #cbd5e1;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.report-icon {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.empty-report h5 {
+    font-weight: 800;
+    color: #334155;
+}
+
+.empty-report p {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.report-title {
+    font-weight: 800;
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+.report-stat {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 12px;
+}
+
+.report-stat p {
+    color: #8490a5;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.report-stat h3 {
+    color: #3154b7;
+    font-weight: 800;
+    margin: 0;
+}
+
+.mercy-student {
+    background: white;
+    border-radius: 10px;
+    padding: 13px;
+    margin-bottom: 9px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #edf0f7;
+    font-size: 14px;
+}
+
+.mercy-student strong {
+    color: #172554;
+}
+
+.mercy-result {
+    color: #15803d;
+    font-weight: 800;
+}
+
+/* Footer */
+
+footer p {
+    color: #475569;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+footer span {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .hero-section h1 {
+        font-size: 29px;
+    }
+
+    .main-card {
+        padding: 19px;
+    }
+
+    .navbar-text {
+        display: none;
+    }
+
+    .section-heading h4 {
+        font-size: 18px;
+    }
+
+    .stat-card {
+        padding: 17px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .mercy-student {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+}
